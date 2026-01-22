@@ -1,0 +1,16 @@
+{
+  "name": "youtube-autoplay-playlist",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build --outDir dist",
+    "dev": "vite",
+    "test": "vitest",
+    "coverage": "vitest --coverage"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Autoplay</title>
+  </head>
+  <body>
+    <div>
+      <label>
+        <input id="autoplay" type="checkbox" /> Activer autoplay
+      </label>
+    </div>
+    <div>
+      <label for="defaultPlaylist">Playlist par défaut (id ou URL):</label>
+      <input id="defaultPlaylist" type="text" placeholder="Ex: PLxxxx ou https://www.youtube.com/playlist?list=PLxxxx" />
+      <button id="savePlaylist">Enregistrer</button>
+      <button id="launchPlaylist">Lancer la playlist par défaut</button>
+    </div>
+    <div>
+      <button id="play">Play</button>
+      <button id="pause">Pause</button>
+      <button id="next">Next</button>
+    </div>
+    <div id="status" aria-live="polite" style="margin-top:8px;color:#b00"></div>
+    </div>
+    <script type="module" src="popup.ts"></script>
+  </body>
+</html>
